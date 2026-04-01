@@ -1,0 +1,12 @@
+{
+  "name": "fireapi",
+  "version": "1.0.0",
+  "description": "API Testing Toolkit",
+  "main": "src/index.js",
+  "bin": {
+    "fireapi": "./bin/cli.js"
+  },
+  "keywords": ["api", "testing", "http", "rest"],
+  "author": "科技含量",
+  "license": "MIT"
+}
